@@ -1,0 +1,77 @@
+# 📝 Knowledge Catalog: Qwik Start - Console
+
+## 📌 Lab Overview
+
+Completed the Google Cloud Skills Boost lab **"Knowledge Catalog: Qwik Start - Console"**.
+
+This lab introduced Knowledge Catalog for organizing and managing data assets. It covered creating data lakes, adding zones, attaching assets, and managing data resources using the Google Cloud Console.
+
+---
+
+## ☁️ About Knowledge Catalog
+
+Knowledge Catalog is a data management and governance service that helps organizations discover, manage, and organize data across different data sources.
+
+It helps create a centralized view of data assets and metadata without moving or duplicating data.
+
+---
+
+## 🛠️ Hands-on Activities
+
+During this lab:
+
+- Enabled the Cloud Dataplex API.
+- Created a data lake in Knowledge Catalog.
+- Added a raw zone to the lake.
+- Enabled metadata discovery for the zone.
+- Created a Cloud Storage bucket.
+- Attached a Cloud Storage bucket as an asset to the zone.
+- Detached assets from zones.
+- Deleted zones and lakes.
+
+---
+
+## 📚 Key Concepts Covered
+
+### 🌊 Data Lakes
+
+A lake is the highest-level organizational structure in Knowledge Catalog.
+
+It represents a specific data area or business domain and helps organize related data resources.
+
+---
+
+### 🗂️ Data Zones
+
+Zones are sub-sections within a lake used to categorize data.
+
+Types of zones:
+
+- **Raw Zone** → Stores data in its original format.
+- **Curated Zone** → Stores cleaned and prepared data for analytics.
+
+---
+
+### 📦 Data Assets
+
+Assets are data resources connected to zones.
+
+In this lab, a Cloud Storage bucket was attached as an asset to a zone for management and discovery.
+
+---
+
+## 💡 Key Takeaways
+
+- Knowledge Catalog helps organize and manage data assets.
+- Data lakes provide a structure for organizing data domains.
+- Zones help categorize data within lakes.
+- Assets connect storage resources with data management systems.
+- Resources can be attached, detached, and managed without moving the underlying data.
+
+---
+
+## 🎯 Lab Summary
+
+This lab provided hands-on experience with Knowledge Catalog by creating and managing lakes, zones, and assets.
+
+It demonstrated how Google Cloud helps organize data resources and manage metadata for better data discovery and governance.
